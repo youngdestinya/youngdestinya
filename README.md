@@ -26,10 +26,13 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 | Cloud Identity | [**FUTIA-IT-Upgrade**](https://github.com/youngdestinya/FUTIA-IT-Upgrade) | Enterprise M365 / Entra ID migration architecture + PowerShell & Python baseline checks |
 | Network Engineering | [**Uniuyo-GIS-Lab-Project**](https://github.com/youngdestinya/Uniuyo-GIS-Lab-Project) | 3-tier Core/Distribution/Access GIS lab topology + Python CIDR/VLAN IPAM validator |
 
-### Venture & EdTech Platforms _(Private Production Repositories)_
+### Ecosystem, EdTech & SaaS Platforms
 
 - **[Truststack Academy](https://truststack.academy/)** — Cybersecurity & technology education ecosystem
 - **[Truststack Learning Bridge](https://learningbridge.truststack.academy/)** — Offline-first rural learning & WAEC/JAMB exam preparation platform
+- **[TrustStack Certify™](https://certify.truststack.ng/)** — Multi-tenant cryptographic digital certificate & SHA-256 / Ed25519 QR credential verification engine
+- **[TrustScope](https://trustscope.truststack.ng/)** — Evidence-led cybersecurity posture & NDPA 2023 / GAID 2025 / CBN 2024 compliance governance engine
+- **[LoanLogic™](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
 - **PostcodeTap** — Digital-postcode 10-second checkout & multi-merchant commerce PWA
 
 ---
