@@ -23,7 +23,7 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 | Security Auditing | [**Cybersecurity-Audit**](https://github.com/youngdestinya/Cybersecurity-Audit) | Security posture audit baseline + weighted Python control compliance scorer |
 | Compliance Engineering | [**Cybersecurity-Implementation-Guideline**](https://github.com/youngdestinya/Cybersecurity-Implementation-Guideline) | NDPA 2023 / NIST / CIS roadmap + CSV compliance validator CLI |
 | Incident Playbooks | [**Cybersecurity-Incident-Handling**](https://github.com/youngdestinya/Cybersecurity-Incident-Handling) | NIST SP 800-61 IR playbook (`P1–P4`) + SLA triage checklist generator |
-| Cloud Identity | [**FUTIA-IT-Upgrade**](https://github.com/youngdestinya/FUTIA-IT-Upgrade) | Enterprise M365 / Entra ID migration architecture + PowerShell & Python baseline checks |
+| Cloud Identity & Web | [**Federal University of Technology Ikot Abasi Web Project**](https://github.com/youngdestinya/Federal-University-of-Technology-Ikot-Abasi-Web-Project) ([futia.edu.ng](https://futia.edu.ng/)) | University web portal + M365 / Entra ID migration architecture & PowerShell/Python baseline checks |
 | Network Engineering | [**Uniuyo-GIS-Lab-Project**](https://github.com/youngdestinya/Uniuyo-GIS-Lab-Project) | 3-tier Core/Distribution/Access GIS lab topology + Python CIDR/VLAN IPAM validator |
 
 ### Ecosystem, EdTech & SaaS Platforms
