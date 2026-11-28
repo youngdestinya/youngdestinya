@@ -32,6 +32,7 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 - **[TrustStack Certify™](https://certify.truststack.ng/)** — Multi-tenant cryptographic digital certificate & SHA-256 / Ed25519 QR credential verification engine
 - **[TrustScope](https://trustscope.truststack.ng/)** — Evidence-led cybersecurity posture & NDPA 2023 / GAID 2025 / CBN 2024 compliance governance engine
 - **[LoanLogic™](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
+- **[AriseSentiment Intelligence](https://arisesentiment.truststack.ng/)** — Dedicated data & new-media intelligence workspace for digital media monitoring, analytics, and source-based reporting
 - **PostcodeTap** — Digital-postcode 10-second checkout & multi-merchant commerce PWA
 
 ---
