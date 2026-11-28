@@ -34,7 +34,6 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 - **[LoanLogic™](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
 - **[AriseSentiment Intelligence](https://arisesentiment.truststack.ng/)** — Dedicated data & new-media intelligence workspace for digital media monitoring, analytics, and source-based reporting
 - **[IReV-Sentinel Pro](https://irevsentinel.truststack.ng/)** — Zero-trust multimodal Form EC8A forensic audit engine with pixel-level tamper detection & cryptographic custody verification
-- **PostcodeTap** — Digital-postcode 10-second checkout & multi-merchant commerce PWA
 
 ---
 
