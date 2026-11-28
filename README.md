@@ -29,7 +29,7 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 ### Venture & EdTech Platforms _(Private Production Repositories)_
 
 - **[Truststack Academy](https://truststack.academy/)** — Cybersecurity & technology education ecosystem
-- **Truststack Learning Bridge** — Offline-first rural learning & WAEC/JAMB exam preparation platform
+- **[Truststack Learning Bridge](https://learningbridge.truststack.academy/)** — Offline-first rural learning & WAEC/JAMB exam preparation platform
 - **PostcodeTap** — Digital-postcode 10-second checkout & multi-merchant commerce PWA
 
 ---
