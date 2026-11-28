@@ -1,8 +1,37 @@
-IT Infrastructure & Operations 
+# Hi, I'm Destiny Young
 
-Cybersecurity
+**Technology Ecosystem Builder · Cybersecurity & GRC Engineer · Full-Stack Engineer**  
+Founder of **Truststack Academy** — designing secure cloud infrastructure, compliance-grade security architectures, and full-stack web platforms.
 
-Digital Transformation
+---
 
-I am available for consulting services:
-Social Connect: https://linktr.ee/youngdestinya
+### Core Engineering Focus
+
+- **Full-Stack Web Systems:** JavaScript / TypeScript, Node.js, Next.js, SQLite / PostgreSQL, Progressive Web Apps (PWAs), REST APIs, Docker & Dokku deployments
+- **Cybersecurity & GRC Engineering:** NIST CSF 2.0, CIS Critical Security Controls, NIST SP 800-61 Incident Response, NDPA 2023 Compliance, Phishing/IOC Triage, Security Auditing & Automated Python Security Tooling
+- **Cloud & Network Infrastructure:** Microsoft 365 / Entra ID, Conditional Access & MFA Hardening, Exchange ATP/DLP, 3-Tier Hierarchical Campus Networking & VLAN/IPAM Design
+
+---
+
+### Selected Open Engineering & Security Repositories
+
+| Focus | Repository | Stack / Engineering Scope |
+| :--- | :--- | :--- |
+| Full-Stack & Cloud Infra | [**sunbeam-atc405**](https://github.com/youngdestinya/sunbeam-atc405) | Zero-dependency Node 24 + `node:sqlite` + `scrypt` RBAC web app, Docker & Dokku deployment |
+| Security Architecture | [**Information-Security-Management-System-Using-NIST-Framework**](https://github.com/youngdestinya/Information-Security-Management-System-Using-NIST-Framework) | NIST CSF / CIS v8 ISMS architecture + Python maturity gap analyzer CLI |
+| Incident Response & Forensics | [**Security-Incident-Response-Report**](https://github.com/youngdestinya/Security-Incident-Response-Report) | Anonymized BEC/phishing response case study + Python `.eml` header & IOC triage CLI |
+| Security Auditing | [**Cybersecurity-Audit**](https://github.com/youngdestinya/Cybersecurity-Audit) | Security posture audit baseline + weighted Python control compliance scorer |
+| Compliance Engineering | [**Cybersecurity-Implementation-Guideline**](https://github.com/youngdestinya/Cybersecurity-Implementation-Guideline) | NDPA 2023 / NIST / CIS roadmap + CSV compliance validator CLI |
+| Incident Playbooks | [**Cybersecurity-Incident-Handling**](https://github.com/youngdestinya/Cybersecurity-Incident-Handling) | NIST SP 800-61 IR playbook (`P1–P4`) + SLA triage checklist generator |
+| Cloud Identity | [**FUTIA-IT-Upgrade**](https://github.com/youngdestinya/FUTIA-IT-Upgrade) | Enterprise M365 / Entra ID migration architecture + PowerShell & Python baseline checks |
+| Network Engineering | [**Uniuyo-GIS-Lab-Project**](https://github.com/youngdestinya/Uniuyo-GIS-Lab-Project) | 3-tier Core/Distribution/Access GIS lab topology + Python CIDR/VLAN IPAM validator |
+
+### Venture & EdTech Platforms _(Private Production Repositories)_
+
+- **[Truststack Academy](https://truststack.academy/)** — Cybersecurity & technology education ecosystem
+- **Truststack Learning Bridge** — Offline-first rural learning & WAEC/JAMB exam preparation platform
+- **PostcodeTap** — Digital-postcode 10-second checkout & multi-merchant commerce PWA
+
+---
+
+Connect: [linktr.ee/youngdestinya](https://linktr.ee/youngdestinya)
