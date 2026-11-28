@@ -1,7 +1,7 @@
 # Hi, I'm Destiny Young
 
-**Technology Ecosystem Builder · Cybersecurity & GRC Engineer · Full-Stack Engineer**  
-Founder of **Truststack Academy** — designing secure cloud infrastructure, compliance-grade security architectures, and full-stack web platforms.
+**Technology Ecosystem Builder · Cybersecurity & GRC Engineer · Full-Stack Engineer · EdTech Innovator**  
+Founder of **[Truststack Academy](https://truststack.academy/)** — designing secure cloud infrastructure, compliance-grade security architectures, EdTech ecosystems, and full-stack web platforms.
 
 ---
 
