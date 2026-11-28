@@ -17,13 +17,12 @@ Founder of **Truststack Academy** — designing secure cloud infrastructure, com
 
 | Focus | Repository | Stack / Engineering Scope |
 | :--- | :--- | :--- |
-| Full-Stack & Cloud Infra | [**sunbeam-atc405**](https://github.com/youngdestinya/sunbeam-atc405) | Zero-dependency Node 24 + `node:sqlite` + `scrypt` RBAC web app, Docker & Dokku deployment |
+| Cloud Identity & Web | [**Federal University of Technology Ikot Abasi Web Project**](https://github.com/youngdestinya/Federal-University-of-Technology-Ikot-Abasi-Web-Project) ([futia.edu.ng](https://futia.edu.ng/)) | University web portal + M365 / Entra ID migration architecture & PowerShell/Python baseline checks |
 | Security Architecture | [**Information-Security-Management-System-Using-NIST-Framework**](https://github.com/youngdestinya/Information-Security-Management-System-Using-NIST-Framework) | NIST CSF / CIS v8 ISMS architecture + Python maturity gap analyzer CLI |
 | Incident Response & Forensics | [**Security-Incident-Response-Report**](https://github.com/youngdestinya/Security-Incident-Response-Report) | Anonymized BEC/phishing response case study + Python `.eml` header & IOC triage CLI |
 | Security Auditing | [**Cybersecurity-Audit**](https://github.com/youngdestinya/Cybersecurity-Audit) | Security posture audit baseline + weighted Python control compliance scorer |
 | Compliance Engineering | [**Cybersecurity-Implementation-Guideline**](https://github.com/youngdestinya/Cybersecurity-Implementation-Guideline) | NDPA 2023 / NIST / CIS roadmap + CSV compliance validator CLI |
 | Incident Playbooks | [**Cybersecurity-Incident-Handling**](https://github.com/youngdestinya/Cybersecurity-Incident-Handling) | NIST SP 800-61 IR playbook (`P1–P4`) + SLA triage checklist generator |
-| Cloud Identity & Web | [**Federal University of Technology Ikot Abasi Web Project**](https://github.com/youngdestinya/Federal-University-of-Technology-Ikot-Abasi-Web-Project) ([futia.edu.ng](https://futia.edu.ng/)) | University web portal + M365 / Entra ID migration architecture & PowerShell/Python baseline checks |
 | Network Engineering | [**Uniuyo-GIS-Lab-Project**](https://github.com/youngdestinya/Uniuyo-GIS-Lab-Project) | 3-tier Core/Distribution/Access GIS lab topology + Python CIDR/VLAN IPAM validator |
 
 ### Ecosystem, EdTech & SaaS Platforms
