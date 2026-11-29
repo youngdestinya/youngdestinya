@@ -34,6 +34,9 @@ Founder of **[Truststack Academy](https://truststack.academy/)** — designing s
 - **[LoanLogic™](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
 - **[AriseSentiment Intelligence](https://arisesentiment.truststack.ng/)** — Dedicated data & new-media intelligence workspace for digital media monitoring, analytics, and source-based reporting
 - **[IReV-Sentinel Pro](https://irevsentinel.truststack.ng/)** — Zero-trust multimodal Form EC8A forensic audit engine with pixel-level tamper detection & cryptographic custody verification
+- **[TERMPILOT](https://termpilot.truststack.ng)** — Offline-first WAEC/NECO CBT Lab, 2025/2026 NERDC Curriculum Engine & WhatsApp AI Teacher Co-Pilot for Nigerian private secondary schools
+
+
 
 ---
 
