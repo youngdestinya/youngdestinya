@@ -1,7 +1,7 @@
 # Hi, I'm Destiny Young
 
 **Technology Ecosystem Builder · Cybersecurity & GRC Engineer · Full-Stack Engineer · EdTech Innovator**  
-Founder of **[Truststack Academy](https://truststack.academy/)** — designing secure cloud infrastructure, compliance-grade security architectures, EdTech ecosystems, and full-stack web platforms.
+Founder of **[Truststack Academy™](https://truststack.academy/)** — designing secure cloud infrastructure, compliance-grade security architectures, EdTech ecosystems, and full-stack web platforms.
 
 ---
 
@@ -27,12 +27,12 @@ Founder of **[Truststack Academy](https://truststack.academy/)** — designing s
 
 ### Ecosystem, EdTech & SaaS Platforms
 
-- **[Truststack Academy](https://truststack.academy/)** — Cybersecurity & technology education ecosystem
+- **[Truststack Academy™](https://truststack.academy/)** — Cybersecurity & technology education ecosystem
 - **[Truststack Learning Bridge](https://learningbridge.truststack.academy/)** — Offline-first rural learning & WAEC/JAMB exam preparation platform
-- **[TrustStack Certify™](https://certify.truststack.ng/)** — Multi-tenant cryptographic digital certificate & SHA-256 / Ed25519 QR credential verification engine
+- **[TrustStack Certify](https://certify.truststack.ng/)** — Multi-tenant cryptographic digital certificate & SHA-256 / Ed25519 QR credential verification engine
 - **[TrustScope](https://trustscope.truststack.ng/)** — Evidence-led cybersecurity posture & NDPA 2023 / GAID 2025 / CBN 2024 compliance governance engine
 - **[TrustGrid](https://trustgrid.truststack.ng/)** — Authorised penetration testing orchestration, live attack-surface topology, guided remediation playbooks & Ed25519-signed retest attestation aligned with OWASP WSTG v4.2, PTES, and NIST SP 800-115
-- **[LoanLogic™](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
+- **[LoanLogic](https://loanlogic.truststack.ng/)** — Multi-tenant microcredit SaaS infrastructure with reducing-balance automation & NIPOST postcode KYC attribution
 - **[AriseSentiment Intelligence](https://arisesentiment.truststack.ng/)** — Dedicated data & new-media intelligence workspace for digital media monitoring, analytics, and source-based reporting
 - **[IReV-Sentinel Pro](https://irevsentinel.truststack.ng/)** — Zero-trust multimodal Form EC8A forensic audit engine with pixel-level tamper detection & cryptographic custody verification
 - **[TERMPILOT](https://termpilot.truststack.ng)** — Offline-first WAEC/NECO CBT Lab, 2025/2026 NERDC Curriculum Engine & WhatsApp AI Teacher Co-Pilot for Nigerian private secondary schools
